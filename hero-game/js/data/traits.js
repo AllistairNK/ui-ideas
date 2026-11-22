@@ -586,6 +586,16 @@ export const HIDDEN_TRAITS = {
     requirement: (a) => a.strength >= 7 && a.luck >= 7,
     weight: 1,
     statBonuses: { attack: 2, defense: 1 }
+  },
+  unbreakableWatch: {
+    id: 'unbreakableWatch',
+    name: 'Unbreakable Watch',
+    flavor: 'You don\'t hold the line because someone ordered it. You hold it because leaving never once occurred to you.',
+    tags: ['fighter'],
+    secretClass: 'sentinel',
+    requirement: (a) => a.vitality >= 8,
+    weight: 2,
+    statBonuses: { defense: 3 }
   }
 };
 
