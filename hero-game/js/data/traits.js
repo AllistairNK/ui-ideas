@@ -596,6 +596,16 @@ export const HIDDEN_TRAITS = {
     requirement: (a) => a.vitality >= 8,
     weight: 2,
     statBonuses: { defense: 3 }
+  },
+  keenMapping: {
+    id: 'keenMapping',
+    name: 'Keen Mapping',
+    flavor: 'You never need to retrace a route. The whole shape of it was already in your head the first time through.',
+    tags: ['rogue'],
+    secretClass: 'cartographer',
+    requirement: (a) => a.intellect >= 6 && a.luck >= 7,
+    weight: 2,
+    statBonuses: { critChance: 2, magicPower: 1 }
   }
 };
 

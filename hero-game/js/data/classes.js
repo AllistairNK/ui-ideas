@@ -79,6 +79,7 @@
 //   Peasant -> Oracle -> ??? (tier 1 only so far)
 //   Peasant -> Crusader -> ??? (tier 1 only so far)
 //   Peasant -> Sentinel -> ??? (tier 1 only so far)
+//   Peasant -> Cartographer -> ??? (tier 1 only so far)
 // ---------------------------------------------------------------------------
 export const CLASSES = {
   peasant: {
@@ -1329,6 +1330,20 @@ export const CLASSES = {
     // Chance to counter-attack when struck (see counterChance in combat.js).
     retaliate: { chance: 20, damageMultiplier: 1.0 }
   },
+  cartographer: {
+    id: 'cartographer',
+    name: 'Cartographer',
+    flavor: 'A cartographer never gets lost -- the map was already right, it was the street that hadn\'t caught up yet.',
+    tier: 1,
+    unlockLevel: 5,
+    unlockAttributeReqs: { intellect: 6, luck: 7 },
+    requiredTrait: 'keenMapping',
+    statScaling: { attack: 0.45, defense: 0.5, magicPower: 0.4, critChance: 0.85 },
+    allowedWeaponTypes: ['dagger', 'bow'],
+    bonusActivityIds: ['rooftop_runs'],
+    // Better yield from Rooftop Runs (see getActivityRates in activityEngine.js).
+    mapBonus: { goldMultiplier: 1.2 }
+  },
   webslinger: {
     id: 'webslinger',
     name: 'Webslinger',
@@ -1638,4 +1653,4 @@ export const CLASSES = {
 
 export const CLASS_CHOICE_LEVEL = 5;
 export const CLASS_CHOICES = ['fighter', 'mage', 'rogue'];
-export const SECRET_CLASS_IDS = ['battlemage', 'warden', 'trickster', 'novicemechanic', 'webslinger', 'corpsecultivator', 'cultivator', 'archer', 'fortuneteller', 'warrior', 'ronin', 'squire', 'viking', 'shaman', 'beastmaster', 'spiritmaster', 'cleric', 'monk', 'alchemist', 'paladin', 'bard', 'druid', 'pirate', 'ninja', 'bloodmage', 'berserker', 'gladiator', 'witch', 'dancer', 'illusionist', 'dragoon', 'merchant', 'avatar', 'necromancer', 'gunslinger', 'summoner', 'jester', 'vampire', 'werewolf', 'duelist', 'blacksmith', 'hunter', 'geomancer', 'inquisitor', 'puppeteer', 'valkyrie', 'reaper', 'tamer', 'scholar', 'miner', 'farmer', 'locksmith', 'acolyte', 'oracle', 'crusader', 'sentinel'];
+export const SECRET_CLASS_IDS = ['battlemage', 'warden', 'trickster', 'novicemechanic', 'webslinger', 'corpsecultivator', 'cultivator', 'archer', 'fortuneteller', 'warrior', 'ronin', 'squire', 'viking', 'shaman', 'beastmaster', 'spiritmaster', 'cleric', 'monk', 'alchemist', 'paladin', 'bard', 'druid', 'pirate', 'ninja', 'bloodmage', 'berserker', 'gladiator', 'witch', 'dancer', 'illusionist', 'dragoon', 'merchant', 'avatar', 'necromancer', 'gunslinger', 'summoner', 'jester', 'vampire', 'werewolf', 'duelist', 'blacksmith', 'hunter', 'geomancer', 'inquisitor', 'puppeteer', 'valkyrie', 'reaper', 'tamer', 'scholar', 'miner', 'farmer', 'locksmith', 'acolyte', 'oracle', 'crusader', 'sentinel', 'cartographer'];
