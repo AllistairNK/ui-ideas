@@ -606,6 +606,16 @@ export const HIDDEN_TRAITS = {
     requirement: (a) => a.intellect >= 6 && a.luck >= 7,
     weight: 2,
     statBonuses: { critChance: 2, magicPower: 1 }
+  },
+  oathbound: {
+    id: 'oathbound',
+    name: 'Oathbound',
+    flavor: 'The vow and the blade stopped being two separate things to carry a long time ago.',
+    tags: ['fighter'],
+    secretClass: 'templar',
+    requirement: (a) => a.strength >= 7 && a.intellect >= 7,
+    weight: 1,
+    statBonuses: { attack: 1, magicPower: 1, defense: 1 }
   }
 };
 

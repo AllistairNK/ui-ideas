@@ -80,6 +80,7 @@
 //   Peasant -> Crusader -> ??? (tier 1 only so far)
 //   Peasant -> Sentinel -> ??? (tier 1 only so far)
 //   Peasant -> Cartographer -> ??? (tier 1 only so far)
+//   Peasant -> Templar -> ??? (tier 1 only so far)
 // ---------------------------------------------------------------------------
 export const CLASSES = {
   peasant: {
@@ -1344,6 +1345,19 @@ export const CLASSES = {
     // Better yield from Rooftop Runs (see getActivityRates in activityEngine.js).
     mapBonus: { goldMultiplier: 1.2 }
   },
+  templar: {
+    id: 'templar',
+    name: 'Templar',
+    flavor: 'A templar never separates the prayer from the swing -- by the time the blade lands, both are already finished.',
+    tier: 1,
+    unlockLevel: 5,
+    unlockAttributeReqs: { strength: 7, intellect: 7 },
+    requiredTrait: 'oathbound',
+    statScaling: { attack: 0.85, defense: 0.95, magicPower: 0.5, critChance: 0.4 },
+    allowedWeaponTypes: ['sword', 'staff'],
+    bonusActivityIds: [],
+    worshipsGods: true // picks a god from gods.js on entering the class
+  },
   webslinger: {
     id: 'webslinger',
     name: 'Webslinger',
@@ -1653,4 +1667,4 @@ export const CLASSES = {
 
 export const CLASS_CHOICE_LEVEL = 5;
 export const CLASS_CHOICES = ['fighter', 'mage', 'rogue'];
-export const SECRET_CLASS_IDS = ['battlemage', 'warden', 'trickster', 'novicemechanic', 'webslinger', 'corpsecultivator', 'cultivator', 'archer', 'fortuneteller', 'warrior', 'ronin', 'squire', 'viking', 'shaman', 'beastmaster', 'spiritmaster', 'cleric', 'monk', 'alchemist', 'paladin', 'bard', 'druid', 'pirate', 'ninja', 'bloodmage', 'berserker', 'gladiator', 'witch', 'dancer', 'illusionist', 'dragoon', 'merchant', 'avatar', 'necromancer', 'gunslinger', 'summoner', 'jester', 'vampire', 'werewolf', 'duelist', 'blacksmith', 'hunter', 'geomancer', 'inquisitor', 'puppeteer', 'valkyrie', 'reaper', 'tamer', 'scholar', 'miner', 'farmer', 'locksmith', 'acolyte', 'oracle', 'crusader', 'sentinel', 'cartographer'];
+export const SECRET_CLASS_IDS = ['battlemage', 'warden', 'trickster', 'novicemechanic', 'webslinger', 'corpsecultivator', 'cultivator', 'archer', 'fortuneteller', 'warrior', 'ronin', 'squire', 'viking', 'shaman', 'beastmaster', 'spiritmaster', 'cleric', 'monk', 'alchemist', 'paladin', 'bard', 'druid', 'pirate', 'ninja', 'bloodmage', 'berserker', 'gladiator', 'witch', 'dancer', 'illusionist', 'dragoon', 'merchant', 'avatar', 'necromancer', 'gunslinger', 'summoner', 'jester', 'vampire', 'werewolf', 'duelist', 'blacksmith', 'hunter', 'geomancer', 'inquisitor', 'puppeteer', 'valkyrie', 'reaper', 'tamer', 'scholar', 'miner', 'farmer', 'locksmith', 'acolyte', 'oracle', 'crusader', 'sentinel', 'cartographer', 'templar'];
