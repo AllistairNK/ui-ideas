@@ -616,6 +616,16 @@ export const HIDDEN_TRAITS = {
     requirement: (a) => a.strength >= 7 && a.intellect >= 7,
     weight: 1,
     statBonuses: { attack: 1, magicPower: 1, defense: 1 }
+  },
+  swiftFeet: {
+    id: 'swiftFeet',
+    name: 'Swift Feet',
+    flavor: 'Nobody\'s timed you getting somewhere. They\'ve just noticed you\'re already there before they looked up.',
+    tags: ['rogue'],
+    secretClass: 'courier',
+    requirement: (a) => a.agility >= 7,
+    weight: 2,
+    statBonuses: { critChance: 2 }
   }
 };
 
