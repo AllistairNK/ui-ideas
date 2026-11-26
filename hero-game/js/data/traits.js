@@ -626,6 +626,16 @@ export const HIDDEN_TRAITS = {
     requirement: (a) => a.agility >= 7,
     weight: 2,
     statBonuses: { critChance: 2 }
+  },
+  commandingVoice: {
+    id: 'commandingVoice',
+    name: 'Commanding Voice',
+    flavor: 'You\'ve never had to raise it twice. Whatever hears you the first time stays convinced.',
+    tags: ['fighter'],
+    secretClass: 'herald',
+    requirement: (a) => a.strength >= 8,
+    weight: 2,
+    statBonuses: { attack: 3 }
   }
 };
 
