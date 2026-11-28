@@ -636,6 +636,16 @@ export const HIDDEN_TRAITS = {
     requirement: (a) => a.strength >= 8,
     weight: 2,
     statBonuses: { attack: 3 }
+  },
+  perfectPalate: {
+    id: 'perfectPalate',
+    name: 'Perfect Palate',
+    flavor: 'One taste tells you everything the recipe got wrong, and usually how to fix it before the second bite.',
+    tags: ['rogue'],
+    secretClass: 'chef',
+    requirement: (a) => a.vitality >= 6 && a.luck >= 7,
+    weight: 2,
+    statBonuses: { critChance: 1, maxHp: 4 }
   }
 };
 

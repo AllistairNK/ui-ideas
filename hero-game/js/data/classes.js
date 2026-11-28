@@ -83,6 +83,7 @@
 //   Peasant -> Templar -> ??? (tier 1 only so far)
 //   Peasant -> Courier -> ??? (tier 1 only so far)
 //   Peasant -> Herald -> ??? (tier 1 only so far)
+//   Peasant -> Chef -> ??? (tier 1 only so far)
 // ---------------------------------------------------------------------------
 export const CLASSES = {
   peasant: {
@@ -1386,6 +1387,20 @@ export const CLASSES = {
     allowedWeaponTypes: ['sword', 'hammer'],
     bonusActivityIds: []
   },
+  chef: {
+    id: 'chef',
+    name: 'Chef',
+    flavor: 'A chef never times the dish by the clock -- the clock\'s just along for the ride once the smell tells them it\'s ready.',
+    tier: 1,
+    unlockLevel: 5,
+    unlockAttributeReqs: { vitality: 6, luck: 7 },
+    requiredTrait: 'perfectPalate',
+    statScaling: { attack: 0.5, defense: 0.55, magicPower: 0.3, critChance: 0.6 },
+    allowedWeaponTypes: ['dagger', 'hammer'],
+    bonusActivityIds: ['odd_jobs'],
+    // Extra gold from Odd Jobs (see getActivityRates in activityEngine.js).
+    choreBonus: { goldMultiplier: 1.2 }
+  },
   webslinger: {
     id: 'webslinger',
     name: 'Webslinger',
@@ -1695,4 +1710,4 @@ export const CLASSES = {
 
 export const CLASS_CHOICE_LEVEL = 5;
 export const CLASS_CHOICES = ['fighter', 'mage', 'rogue'];
-export const SECRET_CLASS_IDS = ['battlemage', 'warden', 'trickster', 'novicemechanic', 'webslinger', 'corpsecultivator', 'cultivator', 'archer', 'fortuneteller', 'warrior', 'ronin', 'squire', 'viking', 'shaman', 'beastmaster', 'spiritmaster', 'cleric', 'monk', 'alchemist', 'paladin', 'bard', 'druid', 'pirate', 'ninja', 'bloodmage', 'berserker', 'gladiator', 'witch', 'dancer', 'illusionist', 'dragoon', 'merchant', 'avatar', 'necromancer', 'gunslinger', 'summoner', 'jester', 'vampire', 'werewolf', 'duelist', 'blacksmith', 'hunter', 'geomancer', 'inquisitor', 'puppeteer', 'valkyrie', 'reaper', 'tamer', 'scholar', 'miner', 'farmer', 'locksmith', 'acolyte', 'oracle', 'crusader', 'sentinel', 'cartographer', 'templar', 'courier', 'herald'];
+export const SECRET_CLASS_IDS = ['battlemage', 'warden', 'trickster', 'novicemechanic', 'webslinger', 'corpsecultivator', 'cultivator', 'archer', 'fortuneteller', 'warrior', 'ronin', 'squire', 'viking', 'shaman', 'beastmaster', 'spiritmaster', 'cleric', 'monk', 'alchemist', 'paladin', 'bard', 'druid', 'pirate', 'ninja', 'bloodmage', 'berserker', 'gladiator', 'witch', 'dancer', 'illusionist', 'dragoon', 'merchant', 'avatar', 'necromancer', 'gunslinger', 'summoner', 'jester', 'vampire', 'werewolf', 'duelist', 'blacksmith', 'hunter', 'geomancer', 'inquisitor', 'puppeteer', 'valkyrie', 'reaper', 'tamer', 'scholar', 'miner', 'farmer', 'locksmith', 'acolyte', 'oracle', 'crusader', 'sentinel', 'cartographer', 'templar', 'courier', 'herald', 'chef'];
