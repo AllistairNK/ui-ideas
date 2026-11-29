@@ -646,6 +646,16 @@ export const HIDDEN_TRAITS = {
     requirement: (a) => a.vitality >= 6 && a.luck >= 7,
     weight: 2,
     statBonuses: { critChance: 1, maxHp: 4 }
+  },
+  threadSight: {
+    id: 'threadSight',
+    name: 'Thread Sight',
+    flavor: 'You see the line a blow is going to take before it\'s finished deciding to take it.',
+    tags: ['mage'],
+    secretClass: 'weaver',
+    requirement: (a) => a.agility >= 6 && a.intellect >= 8,
+    weight: 1,
+    statBonuses: { magicPower: 2, defense: 1 }
   }
 };
 
