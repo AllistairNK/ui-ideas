@@ -656,6 +656,16 @@ export const HIDDEN_TRAITS = {
     requirement: (a) => a.agility >= 6 && a.intellect >= 8,
     weight: 1,
     statBonuses: { magicPower: 2, defense: 1 }
+  },
+  demolitionsInstinct: {
+    id: 'demolitionsInstinct',
+    name: 'Demolitions Instinct',
+    flavor: 'You can tell exactly where to place it so the whole thing comes down at once, not in pieces.',
+    tags: ['rogue'],
+    secretClass: 'saboteur',
+    requirement: (a) => a.agility >= 7 && a.luck >= 7,
+    weight: 1,
+    statBonuses: { attack: 2, critChance: 1 }
   }
 };
 
