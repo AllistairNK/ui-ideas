@@ -666,6 +666,16 @@ export const HIDDEN_TRAITS = {
     requirement: (a) => a.agility >= 7 && a.luck >= 7,
     weight: 1,
     statBonuses: { attack: 2, critChance: 1 }
+  },
+  depthsCalling: {
+    id: 'depthsCalling',
+    name: 'Depths Calling',
+    flavor: 'Your lungs stopped keeping the usual schedule a while ago. The water hasn\'t complained yet.',
+    tags: ['rogue'],
+    secretClass: 'diver',
+    requirement: (a) => a.vitality >= 7 && a.agility >= 7,
+    weight: 1,
+    statBonuses: { defense: 1, maxHp: 5 }
   }
 };
 
