@@ -676,6 +676,16 @@ export const HIDDEN_TRAITS = {
     requirement: (a) => a.vitality >= 7 && a.agility >= 7,
     weight: 1,
     statBonuses: { defense: 1, maxHp: 5 }
+  },
+  steadyHands: {
+    id: 'steadyHands',
+    name: 'Steady Hands',
+    flavor: 'You\'ve never once watched the thing you threw. Your hands already know it\'s coming back right.',
+    tags: ['rogue'],
+    secretClass: 'juggler',
+    requirement: (a) => a.luck >= 7 && a.agility >= 6,
+    weight: 2,
+    statBonuses: { critChance: 2 }
   }
 };
 
