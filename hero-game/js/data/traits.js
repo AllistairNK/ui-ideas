@@ -686,6 +686,16 @@ export const HIDDEN_TRAITS = {
     requirement: (a) => a.luck >= 7 && a.agility >= 6,
     weight: 2,
     statBonuses: { critChance: 2 }
+  },
+  magpieEye: {
+    id: 'magpieEye',
+    name: 'Magpie Eye',
+    flavor: 'You clock the one worthwhile thing in a pile of junk before anyone else has finished calling it junk.',
+    tags: ['rogue'],
+    secretClass: 'collector',
+    requirement: (a) => a.luck >= 7 && a.vitality >= 7,
+    weight: 1,
+    statBonuses: { critChance: 1, maxHp: 4 }
   }
 };
 

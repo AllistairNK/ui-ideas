@@ -88,6 +88,7 @@
 //   Peasant -> Saboteur -> ??? (tier 1 only so far)
 //   Peasant -> Diver -> ??? (tier 1 only so far)
 //   Peasant -> Juggler -> ??? (tier 1 only so far)
+//   Peasant -> Collector -> ??? (tier 1 only so far)
 // ---------------------------------------------------------------------------
 export const CLASSES = {
   peasant: {
@@ -1455,6 +1456,18 @@ export const CLASSES = {
     allowedWeaponTypes: ['dagger'],
     bonusActivityIds: []
   },
+  collector: {
+    id: 'collector',
+    name: 'Collector',
+    flavor: 'A collector never walks away from a find empty-handed -- the trick was never finding it, just recognizing it.',
+    tier: 1,
+    unlockLevel: 5,
+    unlockAttributeReqs: { luck: 7, vitality: 7 },
+    requiredTrait: 'magpieEye',
+    statScaling: { attack: 0.45, defense: 0.6, magicPower: 0.3, critChance: 0.75 },
+    allowedWeaponTypes: ['dagger', 'gauntlet'],
+    bonusActivityIds: ['scavenge']
+  },
   webslinger: {
     id: 'webslinger',
     name: 'Webslinger',
@@ -1764,4 +1777,4 @@ export const CLASSES = {
 
 export const CLASS_CHOICE_LEVEL = 5;
 export const CLASS_CHOICES = ['fighter', 'mage', 'rogue'];
-export const SECRET_CLASS_IDS = ['battlemage', 'warden', 'trickster', 'novicemechanic', 'webslinger', 'corpsecultivator', 'cultivator', 'archer', 'fortuneteller', 'warrior', 'ronin', 'squire', 'viking', 'shaman', 'beastmaster', 'spiritmaster', 'cleric', 'monk', 'alchemist', 'paladin', 'bard', 'druid', 'pirate', 'ninja', 'bloodmage', 'berserker', 'gladiator', 'witch', 'dancer', 'illusionist', 'dragoon', 'merchant', 'avatar', 'necromancer', 'gunslinger', 'summoner', 'jester', 'vampire', 'werewolf', 'duelist', 'blacksmith', 'hunter', 'geomancer', 'inquisitor', 'puppeteer', 'valkyrie', 'reaper', 'tamer', 'scholar', 'miner', 'farmer', 'locksmith', 'acolyte', 'oracle', 'crusader', 'sentinel', 'cartographer', 'templar', 'courier', 'herald', 'chef', 'weaver', 'saboteur', 'diver', 'juggler'];
+export const SECRET_CLASS_IDS = ['battlemage', 'warden', 'trickster', 'novicemechanic', 'webslinger', 'corpsecultivator', 'cultivator', 'archer', 'fortuneteller', 'warrior', 'ronin', 'squire', 'viking', 'shaman', 'beastmaster', 'spiritmaster', 'cleric', 'monk', 'alchemist', 'paladin', 'bard', 'druid', 'pirate', 'ninja', 'bloodmage', 'berserker', 'gladiator', 'witch', 'dancer', 'illusionist', 'dragoon', 'merchant', 'avatar', 'necromancer', 'gunslinger', 'summoner', 'jester', 'vampire', 'werewolf', 'duelist', 'blacksmith', 'hunter', 'geomancer', 'inquisitor', 'puppeteer', 'valkyrie', 'reaper', 'tamer', 'scholar', 'miner', 'farmer', 'locksmith', 'acolyte', 'oracle', 'crusader', 'sentinel', 'cartographer', 'templar', 'courier', 'herald', 'chef', 'weaver', 'saboteur', 'diver', 'juggler', 'collector'];
