@@ -696,6 +696,16 @@ export const HIDDEN_TRAITS = {
     requirement: (a) => a.luck >= 7 && a.vitality >= 7,
     weight: 1,
     statBonuses: { critChance: 1, maxHp: 4 }
+  },
+  runicAttunement: {
+    id: 'runicAttunement',
+    name: 'Runic Attunement',
+    flavor: 'The marks hold still for you. For everyone else, they just look like scratches that got lucky.',
+    tags: ['mage'],
+    secretClass: 'runeweaver',
+    requirement: (a) => a.intellect >= 8 && a.luck >= 6,
+    weight: 1,
+    statBonuses: { magicPower: 3 }
   }
 };
 
