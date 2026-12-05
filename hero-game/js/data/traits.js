@@ -706,6 +706,16 @@ export const HIDDEN_TRAITS = {
     requirement: (a) => a.intellect >= 8 && a.luck >= 6,
     weight: 1,
     statBonuses: { magicPower: 3 }
+  },
+  eyeOfTheStorm: {
+    id: 'eyeOfTheStorm',
+    name: 'Eye of the Storm',
+    flavor: 'The air charges before you even raise a hand. It\'s been waiting on you, not the other way around.',
+    tags: ['mage'],
+    secretClass: 'stormcaller',
+    requirement: (a) => a.intellect >= 6 && a.vitality >= 8,
+    weight: 1,
+    statBonuses: { magicPower: 2, maxHp: 4 }
   }
 };
 
