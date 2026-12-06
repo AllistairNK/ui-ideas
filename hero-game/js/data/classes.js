@@ -91,6 +91,7 @@
 //   Peasant -> Collector -> ??? (tier 1 only so far)
 //   Peasant -> Runeweaver -> ??? (tier 1 only so far)
 //   Peasant -> Stormcaller -> ??? (tier 1 only so far)
+//   Peasant -> Frostknight -> ??? (tier 1 only so far)
 // ---------------------------------------------------------------------------
 export const CLASSES = {
   peasant: {
@@ -1494,6 +1495,18 @@ export const CLASSES = {
     allowedWeaponTypes: ['staff', 'hammer'],
     bonusActivityIds: ['study']
   },
+  frostknight: {
+    id: 'frostknight',
+    name: 'Frostknight',
+    flavor: 'A frostknight doesn\'t block the blow -- the cold already slowed it before it got anywhere worth blocking.',
+    tier: 1,
+    unlockLevel: 5,
+    unlockAttributeReqs: { strength: 6, intellect: 7 },
+    requiredTrait: 'wintersOath',
+    statScaling: { attack: 0.9, defense: 0.9, magicPower: 0.45, critChance: 0.4 },
+    allowedWeaponTypes: ['sword', 'spear'],
+    bonusActivityIds: []
+  },
   webslinger: {
     id: 'webslinger',
     name: 'Webslinger',
@@ -1803,4 +1816,4 @@ export const CLASSES = {
 
 export const CLASS_CHOICE_LEVEL = 5;
 export const CLASS_CHOICES = ['fighter', 'mage', 'rogue'];
-export const SECRET_CLASS_IDS = ['battlemage', 'warden', 'trickster', 'novicemechanic', 'webslinger', 'corpsecultivator', 'cultivator', 'archer', 'fortuneteller', 'warrior', 'ronin', 'squire', 'viking', 'shaman', 'beastmaster', 'spiritmaster', 'cleric', 'monk', 'alchemist', 'paladin', 'bard', 'druid', 'pirate', 'ninja', 'bloodmage', 'berserker', 'gladiator', 'witch', 'dancer', 'illusionist', 'dragoon', 'merchant', 'avatar', 'necromancer', 'gunslinger', 'summoner', 'jester', 'vampire', 'werewolf', 'duelist', 'blacksmith', 'hunter', 'geomancer', 'inquisitor', 'puppeteer', 'valkyrie', 'reaper', 'tamer', 'scholar', 'miner', 'farmer', 'locksmith', 'acolyte', 'oracle', 'crusader', 'sentinel', 'cartographer', 'templar', 'courier', 'herald', 'chef', 'weaver', 'saboteur', 'diver', 'juggler', 'collector', 'runeweaver', 'stormcaller'];
+export const SECRET_CLASS_IDS = ['battlemage', 'warden', 'trickster', 'novicemechanic', 'webslinger', 'corpsecultivator', 'cultivator', 'archer', 'fortuneteller', 'warrior', 'ronin', 'squire', 'viking', 'shaman', 'beastmaster', 'spiritmaster', 'cleric', 'monk', 'alchemist', 'paladin', 'bard', 'druid', 'pirate', 'ninja', 'bloodmage', 'berserker', 'gladiator', 'witch', 'dancer', 'illusionist', 'dragoon', 'merchant', 'avatar', 'necromancer', 'gunslinger', 'summoner', 'jester', 'vampire', 'werewolf', 'duelist', 'blacksmith', 'hunter', 'geomancer', 'inquisitor', 'puppeteer', 'valkyrie', 'reaper', 'tamer', 'scholar', 'miner', 'farmer', 'locksmith', 'acolyte', 'oracle', 'crusader', 'sentinel', 'cartographer', 'templar', 'courier', 'herald', 'chef', 'weaver', 'saboteur', 'diver', 'juggler', 'collector', 'runeweaver', 'stormcaller', 'frostknight'];

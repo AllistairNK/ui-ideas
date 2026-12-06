@@ -716,6 +716,16 @@ export const HIDDEN_TRAITS = {
     requirement: (a) => a.intellect >= 6 && a.vitality >= 8,
     weight: 1,
     statBonuses: { magicPower: 2, maxHp: 4 }
+  },
+  wintersOath: {
+    id: 'wintersOath',
+    name: 'Winter\'s Oath',
+    flavor: 'The cold never bothered you. It settled in a while ago and decided to stay on your side.',
+    tags: ['fighter'],
+    secretClass: 'frostknight',
+    requirement: (a) => a.strength >= 6 && a.intellect >= 7,
+    weight: 1,
+    statBonuses: { defense: 1, magicPower: 2 }
   }
 };
 
