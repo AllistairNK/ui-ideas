@@ -726,6 +726,16 @@ export const HIDDEN_TRAITS = {
     requirement: (a) => a.strength >= 6 && a.intellect >= 7,
     weight: 1,
     statBonuses: { defense: 1, magicPower: 2 }
+  },
+  umbralWhisper: {
+    id: 'umbralWhisper',
+    name: 'Umbral Whisper',
+    flavor: 'The shadows don\'t lengthen around you by accident. They\'re just getting comfortable.',
+    tags: ['mage'],
+    secretClass: 'shadowmancer',
+    requirement: (a) => a.intellect >= 7 && a.agility >= 6,
+    weight: 2,
+    statBonuses: { magicPower: 2, critChance: 1 }
   }
 };
 
