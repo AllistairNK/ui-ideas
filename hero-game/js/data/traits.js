@@ -736,6 +736,16 @@ export const HIDDEN_TRAITS = {
     requirement: (a) => a.intellect >= 7 && a.agility >= 6,
     weight: 2,
     statBonuses: { magicPower: 2, critChance: 1 }
+  },
+  emberHeart: {
+    id: 'emberHeart',
+    name: 'Ember Heart',
+    flavor: 'Something in your chest never quite went out. It just waits for a reason to show.',
+    tags: ['fighter'],
+    secretClass: 'ashborn',
+    requirement: (a) => a.strength >= 8 && a.vitality >= 6,
+    weight: 1,
+    statBonuses: { attack: 2, defense: 1 }
   }
 };
 
