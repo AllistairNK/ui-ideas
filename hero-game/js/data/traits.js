@@ -746,6 +746,16 @@ export const HIDDEN_TRAITS = {
     requirement: (a) => a.strength >= 8 && a.vitality >= 6,
     weight: 1,
     statBonuses: { attack: 2, defense: 1 }
+  },
+  cosmicSight: {
+    id: 'cosmicSight',
+    name: 'Cosmic Sight',
+    flavor: 'The sky never looks empty to you. There\'s always something up there already deciding how this goes.',
+    tags: ['mage'],
+    secretClass: 'starseer',
+    requirement: (a) => a.intellect >= 7 && a.luck >= 8,
+    weight: 1,
+    statBonuses: { magicPower: 2, critChance: 1 }
   }
 };
 
