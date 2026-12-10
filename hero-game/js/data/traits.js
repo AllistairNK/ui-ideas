@@ -756,6 +756,16 @@ export const HIDDEN_TRAITS = {
     requirement: (a) => a.intellect >= 7 && a.luck >= 8,
     weight: 1,
     statBonuses: { magicPower: 2, critChance: 1 }
+  },
+  lunarEdge: {
+    id: 'lunarEdge',
+    name: 'Lunar Edge',
+    flavor: 'The blade catches light that isn\'t there yet. By the time anyone notices the moon, the cut\'s already finished.',
+    tags: ['rogue'],
+    secretClass: 'moonblade',
+    requirement: (a) => a.agility >= 8 && a.luck >= 6,
+    weight: 1,
+    statBonuses: { attack: 2, critChance: 2 }
   }
 };
 
