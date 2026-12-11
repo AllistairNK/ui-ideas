@@ -766,6 +766,16 @@ export const HIDDEN_TRAITS = {
     requirement: (a) => a.agility >= 8 && a.luck >= 6,
     weight: 1,
     statBonuses: { attack: 2, critChance: 2 }
+  },
+  drakebane: {
+    id: 'drakebane',
+    name: 'Drakebane',
+    flavor: 'You\'ve read the scale pattern before the first swing even lands. Every one after that just confirms it.',
+    tags: ['fighter'],
+    secretClass: 'wyrmbreaker',
+    requirement: (a) => a.strength >= 8 && a.agility >= 6,
+    weight: 1,
+    statBonuses: { attack: 2, defense: 1 }
   }
 };
 
