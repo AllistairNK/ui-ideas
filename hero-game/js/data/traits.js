@@ -776,6 +776,16 @@ export const HIDDEN_TRAITS = {
     requirement: (a) => a.strength >= 8 && a.agility >= 6,
     weight: 1,
     statBonuses: { attack: 2, defense: 1 }
+  },
+  cursewroughtBlade: {
+    id: 'cursewroughtBlade',
+    name: 'Cursewrought Blade',
+    flavor: 'The edge doesn\'t need to be sharp. Whatever it\'s bound to do, it was always going to do anyway.',
+    tags: ['fighter'],
+    secretClass: 'hexknight',
+    requirement: (a) => a.strength >= 6 && a.luck >= 8,
+    weight: 1,
+    statBonuses: { attack: 1, magicPower: 2 }
   }
 };
 
