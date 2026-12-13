@@ -786,6 +786,16 @@ export const HIDDEN_TRAITS = {
     requirement: (a) => a.strength >= 6 && a.luck >= 8,
     weight: 1,
     statBonuses: { attack: 1, magicPower: 2 }
+  },
+  tetheredSoul: {
+    id: 'tetheredSoul',
+    name: 'Tethered Soul',
+    flavor: 'Something stays close to you that nobody else in the room can see. It\'s never once tried to leave.',
+    tags: ['mage'],
+    secretClass: 'soulbinder',
+    requirement: (a) => a.intellect >= 8 && a.vitality >= 6,
+    weight: 1,
+    statBonuses: { magicPower: 2, maxHp: 4 }
   }
 };
 
