@@ -796,6 +796,16 @@ export const HIDDEN_TRAITS = {
     requirement: (a) => a.intellect >= 8 && a.vitality >= 6,
     weight: 1,
     statBonuses: { magicPower: 2, maxHp: 4 }
+  },
+  deathlessVigil: {
+    id: 'deathlessVigil',
+    name: 'Deathless Vigil',
+    flavor: 'You\'ve stood watch over ground that doesn\'t stay settled, and nothing buried under it has ever outlasted your patience.',
+    tags: ['fighter'],
+    secretClass: 'gravewarden',
+    requirement: (a) => a.strength >= 6 && a.vitality >= 8,
+    weight: 1,
+    statBonuses: { defense: 2, maxHp: 5 }
   }
 };
 
