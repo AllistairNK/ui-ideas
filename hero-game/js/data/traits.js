@@ -806,6 +806,16 @@ export const HIDDEN_TRAITS = {
     requirement: (a) => a.strength >= 6 && a.vitality >= 8,
     weight: 1,
     statBonuses: { defense: 2, maxHp: 5 }
+  },
+  duneborn: {
+    id: 'duneborn',
+    name: 'Duneborn',
+    flavor: 'The heat that breaks everyone else just thins the air around you. You\'ve never minded the wait.',
+    tags: ['rogue'],
+    secretClass: 'sandreaver',
+    requirement: (a) => a.agility >= 6 && a.vitality >= 8,
+    weight: 1,
+    statBonuses: { attack: 1, maxHp: 5 }
   }
 };
 
