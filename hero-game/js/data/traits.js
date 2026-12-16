@@ -816,6 +816,16 @@ export const HIDDEN_TRAITS = {
     requirement: (a) => a.agility >= 6 && a.vitality >= 8,
     weight: 1,
     statBonuses: { attack: 1, maxHp: 5 }
+  },
+  phalanxDiscipline: {
+    id: 'phalanxDiscipline',
+    name: 'Phalanx Discipline',
+    flavor: 'You hold the gap without being told to. Nobody\'s had to remind you where the line is in years.',
+    tags: ['fighter'],
+    secretClass: 'myrmidon',
+    requirement: (a) => a.strength >= 7 && a.vitality >= 8,
+    weight: 1,
+    statBonuses: { defense: 2, attack: 1 }
   }
 };
 
