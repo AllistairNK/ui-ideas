@@ -826,6 +826,16 @@ export const HIDDEN_TRAITS = {
     requirement: (a) => a.strength >= 7 && a.vitality >= 8,
     weight: 1,
     statBonuses: { defense: 2, attack: 1 }
+  },
+  tidebound: {
+    id: 'tidebound',
+    name: 'Tidebound',
+    flavor: 'The water answers before you finish asking. It\'s been doing that for longer than you\'ve noticed.',
+    tags: ['mage'],
+    secretClass: 'tidecaller',
+    requirement: (a) => a.intellect >= 6 && a.luck >= 8,
+    weight: 1,
+    statBonuses: { magicPower: 2, critChance: 1 }
   }
 };
 
