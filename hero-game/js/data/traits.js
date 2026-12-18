@@ -836,6 +836,16 @@ export const HIDDEN_TRAITS = {
     requirement: (a) => a.intellect >= 6 && a.luck >= 8,
     weight: 1,
     statBonuses: { magicPower: 2, critChance: 1 }
+  },
+  gorgonsGaze: {
+    id: 'gorgonsGaze',
+    name: "Gorgon's Gaze",
+    flavor: 'Whatever you look at too long just stops moving. You\'ve learned when that\'s useful and when it\'s rude.',
+    tags: ['fighter'],
+    secretClass: 'gorgonblade',
+    requirement: (a) => a.intellect >= 8 && a.strength >= 6,
+    weight: 1,
+    statBonuses: { attack: 1, magicPower: 2 }
   }
 };
 
