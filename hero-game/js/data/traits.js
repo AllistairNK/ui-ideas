@@ -846,6 +846,16 @@ export const HIDDEN_TRAITS = {
     requirement: (a) => a.intellect >= 8 && a.strength >= 6,
     weight: 1,
     statBonuses: { attack: 1, magicPower: 2 }
+  },
+  chimericBlood: {
+    id: 'chimericBlood',
+    name: 'Chimeric Blood',
+    flavor: 'More than one thing runs through you, and none of them have ever agreed to leave.',
+    tags: ['fighter'],
+    secretClass: 'chimera',
+    requirement: (a) => a.strength >= 7 && a.agility >= 6 && a.vitality >= 6,
+    weight: 1,
+    statBonuses: { attack: 1, defense: 1, critChance: 1 }
   }
 };
 
