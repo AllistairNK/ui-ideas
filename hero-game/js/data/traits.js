@@ -856,6 +856,16 @@ export const HIDDEN_TRAITS = {
     requirement: (a) => a.strength >= 7 && a.agility >= 6 && a.vitality >= 6,
     weight: 1,
     statBonuses: { attack: 1, defense: 1, critChance: 1 }
+  },
+  spectralStep: {
+    id: 'spectralStep',
+    name: 'Spectral Step',
+    flavor: 'A room with you in it doesn\'t feel crowded. It just feels, afterward, like it was never quite empty either.',
+    tags: ['rogue'],
+    secretClass: 'wraithblade',
+    requirement: (a) => a.agility >= 8 && a.intellect >= 7,
+    weight: 1,
+    statBonuses: { critChance: 2, magicPower: 1 }
   }
 };
 
