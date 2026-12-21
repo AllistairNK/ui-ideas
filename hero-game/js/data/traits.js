@@ -866,6 +866,16 @@ export const HIDDEN_TRAITS = {
     requirement: (a) => a.agility >= 8 && a.intellect >= 7,
     weight: 1,
     statBonuses: { critChance: 2, magicPower: 1 }
+  },
+  forgedSoul: {
+    id: 'forgedSoul',
+    name: 'Forged Soul',
+    flavor: 'Something in you set like metal a long time ago. It never quite cooled back down to flesh.',
+    tags: ['fighter'],
+    secretClass: 'ironsoul',
+    requirement: (a) => a.strength >= 8 && a.intellect >= 8,
+    weight: 1,
+    statBonuses: { attack: 1, defense: 1, magicPower: 1 }
   }
 };
 
