@@ -876,6 +876,16 @@ export const HIDDEN_TRAITS = {
     requirement: (a) => a.strength >= 8 && a.intellect >= 8,
     weight: 1,
     statBonuses: { attack: 1, defense: 1, magicPower: 1 }
+  },
+  dragonkin: {
+    id: 'dragonkin',
+    name: 'Dragonkin',
+    flavor: 'Something scaled runs further back in your family than anyone\'s ever been willing to admit out loud.',
+    tags: ['mage'],
+    secretClass: 'glintscale',
+    requirement: (a) => a.agility >= 7 && a.intellect >= 8,
+    weight: 1,
+    statBonuses: { magicPower: 2, critChance: 1 }
   }
 };
 
