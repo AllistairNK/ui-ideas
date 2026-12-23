@@ -108,6 +108,7 @@
 //   Peasant -> Wraithblade -> ??? (tier 1 only so far)
 //   Peasant -> Ironsoul -> ??? (tier 1 only so far)
 //   Peasant -> Glintscale -> ??? (tier 1 only so far)
+//   Peasant -> Mistshade -> ??? (tier 1 only so far)
 // ---------------------------------------------------------------------------
 export const CLASSES = {
   peasant: {
@@ -1715,6 +1716,18 @@ export const CLASSES = {
     allowedWeaponTypes: ['staff', 'katana'],
     bonusActivityIds: ['study']
   },
+  mistshade: {
+    id: 'mistshade',
+    name: 'Mistshade',
+    flavor: 'A mistshade never really leaves the room -- the fog just stops bothering to show where they went.',
+    tier: 1,
+    unlockLevel: 5,
+    unlockAttributeReqs: { agility: 6, luck: 8 },
+    requiredTrait: 'fogbornGrace',
+    statScaling: { attack: 0.6, defense: 0.4, magicPower: 0.3, critChance: 0.95 },
+    allowedWeaponTypes: ['dagger', 'bow'],
+    bonusActivityIds: []
+  },
   webslinger: {
     id: 'webslinger',
     name: 'Webslinger',
@@ -2024,4 +2037,4 @@ export const CLASSES = {
 
 export const CLASS_CHOICE_LEVEL = 5;
 export const CLASS_CHOICES = ['fighter', 'mage', 'rogue'];
-export const SECRET_CLASS_IDS = ['battlemage', 'warden', 'trickster', 'novicemechanic', 'webslinger', 'corpsecultivator', 'cultivator', 'archer', 'fortuneteller', 'warrior', 'ronin', 'squire', 'viking', 'shaman', 'beastmaster', 'spiritmaster', 'cleric', 'monk', 'alchemist', 'paladin', 'bard', 'druid', 'pirate', 'ninja', 'bloodmage', 'berserker', 'gladiator', 'witch', 'dancer', 'illusionist', 'dragoon', 'merchant', 'avatar', 'necromancer', 'gunslinger', 'summoner', 'jester', 'vampire', 'werewolf', 'duelist', 'blacksmith', 'hunter', 'geomancer', 'inquisitor', 'puppeteer', 'valkyrie', 'reaper', 'tamer', 'scholar', 'miner', 'farmer', 'locksmith', 'acolyte', 'oracle', 'crusader', 'sentinel', 'cartographer', 'templar', 'courier', 'herald', 'chef', 'weaver', 'saboteur', 'diver', 'juggler', 'collector', 'runeweaver', 'stormcaller', 'frostknight', 'shadowmancer', 'ashborn', 'starseer', 'moonblade', 'wyrmbreaker', 'hexknight', 'soulbinder', 'gravewarden', 'sandreaver', 'myrmidon', 'tidecaller', 'gorgonblade', 'chimera', 'wraithblade', 'ironsoul', 'glintscale'];
+export const SECRET_CLASS_IDS = ['battlemage', 'warden', 'trickster', 'novicemechanic', 'webslinger', 'corpsecultivator', 'cultivator', 'archer', 'fortuneteller', 'warrior', 'ronin', 'squire', 'viking', 'shaman', 'beastmaster', 'spiritmaster', 'cleric', 'monk', 'alchemist', 'paladin', 'bard', 'druid', 'pirate', 'ninja', 'bloodmage', 'berserker', 'gladiator', 'witch', 'dancer', 'illusionist', 'dragoon', 'merchant', 'avatar', 'necromancer', 'gunslinger', 'summoner', 'jester', 'vampire', 'werewolf', 'duelist', 'blacksmith', 'hunter', 'geomancer', 'inquisitor', 'puppeteer', 'valkyrie', 'reaper', 'tamer', 'scholar', 'miner', 'farmer', 'locksmith', 'acolyte', 'oracle', 'crusader', 'sentinel', 'cartographer', 'templar', 'courier', 'herald', 'chef', 'weaver', 'saboteur', 'diver', 'juggler', 'collector', 'runeweaver', 'stormcaller', 'frostknight', 'shadowmancer', 'ashborn', 'starseer', 'moonblade', 'wyrmbreaker', 'hexknight', 'soulbinder', 'gravewarden', 'sandreaver', 'myrmidon', 'tidecaller', 'gorgonblade', 'chimera', 'wraithblade', 'ironsoul', 'glintscale', 'mistshade'];

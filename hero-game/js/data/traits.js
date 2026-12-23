@@ -886,6 +886,16 @@ export const HIDDEN_TRAITS = {
     requirement: (a) => a.agility >= 7 && a.intellect >= 8,
     weight: 1,
     statBonuses: { magicPower: 2, critChance: 1 }
+  },
+  fogbornGrace: {
+    id: 'fogbornGrace',
+    name: 'Fogborn Grace',
+    flavor: 'The edges of you blur a little whenever a room gets crowded. It\'s never once worked against you.',
+    tags: ['rogue'],
+    secretClass: 'mistshade',
+    requirement: (a) => a.agility >= 6 && a.luck >= 8,
+    weight: 1,
+    statBonuses: { critChance: 2, defense: 1 }
   }
 };
 
