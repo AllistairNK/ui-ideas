@@ -896,6 +896,16 @@ export const HIDDEN_TRAITS = {
     requirement: (a) => a.agility >= 6 && a.luck >= 8,
     weight: 1,
     statBonuses: { critChance: 2, defense: 1 }
+  },
+  galeborn: {
+    id: 'galeborn',
+    name: 'Galeborn',
+    flavor: 'The wind picks up a half-step before you move, like it already knew which way you were going.',
+    tags: ['rogue'],
+    secretClass: 'skyrend',
+    requirement: (a) => a.strength >= 6 && a.agility >= 8,
+    weight: 1,
+    statBonuses: { attack: 2, critChance: 1 }
   }
 };
 
