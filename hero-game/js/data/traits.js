@@ -906,6 +906,16 @@ export const HIDDEN_TRAITS = {
     requirement: (a) => a.strength >= 6 && a.agility >= 8,
     weight: 1,
     statBonuses: { attack: 2, critChance: 1 }
+  },
+  livingBramble: {
+    id: 'livingBramble',
+    name: 'Living Bramble',
+    flavor: 'Something green and thorned grew in where a wound should have scarred over plain.',
+    tags: ['fighter'],
+    secretClass: 'thornlord',
+    requirement: (a) => a.strength >= 8 && a.vitality >= 7,
+    weight: 1,
+    statBonuses: { defense: 2, attack: 1 }
   }
 };
 
