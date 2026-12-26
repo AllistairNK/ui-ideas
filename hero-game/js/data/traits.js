@@ -916,6 +916,16 @@ export const HIDDEN_TRAITS = {
     requirement: (a) => a.strength >= 8 && a.vitality >= 7,
     weight: 1,
     statBonuses: { defense: 2, attack: 1 }
+  },
+  venomkissed: {
+    id: 'venomkissed',
+    name: 'Venomkissed',
+    flavor: 'Nothing you cut gets better after. It just stops arguing with you a little sooner.',
+    tags: ['rogue'],
+    secretClass: 'nightbloom',
+    requirement: (a) => a.agility >= 8 && a.luck >= 7,
+    weight: 1,
+    statBonuses: { attack: 1, critChance: 2 }
   }
 };
 
