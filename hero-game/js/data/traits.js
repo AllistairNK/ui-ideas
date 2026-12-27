@@ -926,6 +926,16 @@ export const HIDDEN_TRAITS = {
     requirement: (a) => a.agility >= 8 && a.luck >= 7,
     weight: 1,
     statBonuses: { attack: 1, critChance: 2 }
+  },
+  magmaVeins: {
+    id: 'magmaVeins',
+    name: 'Magma Veins',
+    flavor: 'Something underneath your skin runs hotter than it should. It never asks permission before it shows.',
+    tags: ['fighter'],
+    secretClass: 'moltenfist',
+    requirement: (a) => a.strength >= 7 && a.intellect >= 8,
+    weight: 1,
+    statBonuses: { attack: 1, magicPower: 2 }
   }
 };
 
