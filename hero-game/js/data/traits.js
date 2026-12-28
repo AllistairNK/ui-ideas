@@ -936,6 +936,16 @@ export const HIDDEN_TRAITS = {
     requirement: (a) => a.strength >= 7 && a.intellect >= 8,
     weight: 1,
     statBonuses: { attack: 1, magicPower: 2 }
+  },
+  shiftingHide: {
+    id: 'shiftingHide',
+    name: 'Shifting Hide',
+    flavor: 'Your shape settles a half-second late, like it\'s still deciding which one actually fits the room.',
+    tags: ['rogue'],
+    secretClass: 'skinwalker',
+    requirement: (a) => a.agility >= 7 && a.luck >= 8,
+    weight: 1,
+    statBonuses: { attack: 1, critChance: 2 }
   }
 };
 
