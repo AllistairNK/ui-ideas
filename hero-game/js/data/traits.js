@@ -946,6 +946,16 @@ export const HIDDEN_TRAITS = {
     requirement: (a) => a.agility >= 7 && a.luck >= 8,
     weight: 1,
     statBonuses: { attack: 1, critChance: 2 }
+  },
+  marrowcraft: {
+    id: 'marrowcraft',
+    name: 'Marrowcraft',
+    flavor: 'Bone listens to you the way clay listens to a potter who\'s never once doubted the shape.',
+    tags: ['fighter'],
+    secretClass: 'boneshaper',
+    requirement: (a) => a.intellect >= 6 && a.strength >= 8,
+    weight: 1,
+    statBonuses: { attack: 1, magicPower: 2 }
   }
 };
 
