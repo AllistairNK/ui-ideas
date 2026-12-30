@@ -956,6 +956,16 @@ export const HIDDEN_TRAITS = {
     requirement: (a) => a.intellect >= 6 && a.strength >= 8,
     weight: 1,
     statBonuses: { attack: 1, magicPower: 2 }
+  },
+  wildsong: {
+    id: 'wildsong',
+    name: 'Wildsong',
+    flavor: 'Something out past the treeline answers the tune before you\'ve finished the first verse.',
+    tags: ['mage'],
+    secretClass: 'wildsinger',
+    requirement: (a) => a.vitality >= 8 && a.luck >= 6,
+    weight: 1,
+    statBonuses: { magicPower: 1, maxHp: 5 }
   }
 };
 
