@@ -966,6 +966,16 @@ export const HIDDEN_TRAITS = {
     requirement: (a) => a.vitality >= 8 && a.luck >= 6,
     weight: 1,
     statBonuses: { magicPower: 1, maxHp: 5 }
+  },
+  threadOfFate: {
+    id: 'threadOfFate',
+    name: 'Thread of Fate',
+    flavor: 'You can see which string in the weave is about to snap. You\'ve just never felt obligated to warn anyone.',
+    tags: ['mage'],
+    secretClass: 'fateweaver',
+    requirement: (a) => a.intellect >= 7 && a.luck >= 7 && a.vitality >= 6,
+    weight: 1,
+    statBonuses: { magicPower: 2, critChance: 1 }
   }
 };
 
