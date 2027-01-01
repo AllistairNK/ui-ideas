@@ -976,6 +976,16 @@ export const HIDDEN_TRAITS = {
     requirement: (a) => a.intellect >= 7 && a.luck >= 7 && a.vitality >= 6,
     weight: 1,
     statBonuses: { magicPower: 2, critChance: 1 }
+  },
+  voidsight: {
+    id: 'voidsight',
+    name: 'Voidsight',
+    flavor: 'The space between one step and the next stopped being empty for you a while ago.',
+    tags: ['rogue'],
+    secretClass: 'voidstalker',
+    requirement: (a) => a.agility >= 7 && a.intellect >= 6 && a.luck >= 6,
+    weight: 1,
+    statBonuses: { attack: 1, critChance: 2 }
   }
 };
 
