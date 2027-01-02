@@ -986,6 +986,16 @@ export const HIDDEN_TRAITS = {
     requirement: (a) => a.agility >= 7 && a.intellect >= 6 && a.luck >= 6,
     weight: 1,
     statBonuses: { attack: 1, critChance: 2 }
+  },
+  starboundWard: {
+    id: 'starboundWard',
+    name: 'Starbound Ward',
+    flavor: 'Something overhead keeps watch whenever you\'re standing your ground. It\'s never once looked away.',
+    tags: ['fighter'],
+    secretClass: 'astralguard',
+    requirement: (a) => a.strength >= 6 && a.intellect >= 7 && a.luck >= 6,
+    weight: 1,
+    statBonuses: { defense: 1, magicPower: 2 }
   }
 };
 
